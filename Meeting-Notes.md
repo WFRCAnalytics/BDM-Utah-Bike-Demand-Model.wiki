@@ -5,7 +5,7 @@
  - @RSG start with model design memo / outline
  - @WFRC start with gathering up all data and sharing with RSG
  - Bob built a bike counts inventory
- - WFRC will build the geoprocessing tools interface and RSG will build the open source backend Python modeling engine and model
+ - WFRC will build the geoprocessing tools interface and RSG will build the backend modeling engine and model
  - Post these notes into this wiki
  - Share model design sketch / outline ahead of time
  - Can share reading assignments / background info with WFRC as well
