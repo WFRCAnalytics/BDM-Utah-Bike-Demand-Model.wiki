@@ -38,7 +38,8 @@ Base scenario steps:
     - trips by mode by time period
     - auto travel time matrix by time period
   - Python script adds z coordinate to every x,y coordinate in the HDF5 data store
-  - Python script disaggregates WFRC model zone-to-zone data to microzone-to-microzone using available data
+  - Python script disaggregates WFRC model zone-to-zone data to microzone-to-microzone
+    - using microzone land use
     - including accessibility measures from multimodal network
   - Python script generates walk and bike route costs using multimodal network
 
@@ -52,7 +53,8 @@ Build scenario steps:
     - zones, zone shapes, land use
   - Python script reads CSV files into pandas DataFrames and store in one HDF5 data store
   - Python script adds z coordinate to every x,y coordinate in the HDF5 data store
-  - Python script updates the disaggregation of WFRC model zone-to-zone data to microzone-to-microzone using available data
+  - Python script updates the disaggregation of WFRC model zone-to-zone data to microzone-to-microzone
+    - using microzone land use
     - including accessibility measures from multimodal network
   - Python script defines the area of influence for the build scenario in order to only run the route costs for a subarea to save time
   - Python script generates walk and bike route costs using multimodal network
