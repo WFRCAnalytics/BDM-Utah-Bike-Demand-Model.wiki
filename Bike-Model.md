@@ -1,7 +1,7 @@
 ## Overview
 ...
 
-## Incremental logit model
+## Incremental logit bike demand model
 ```
 build_bike_trips = total_trips * [
   (base_bike_trips * exp(build_utility - base_utility) / 
