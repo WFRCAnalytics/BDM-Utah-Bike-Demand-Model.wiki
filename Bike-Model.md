@@ -49,5 +49,6 @@ Build scenario steps:
   - Python script defines the area of influence for the build scenario in order to only run the route costs for a subarea to save time
   - Python script generates walk and bike route costs using multimodal network
   - Python script runs incremental logit model using the trips by mode and change in bike route utility 
+  - Python script summarizes results and returns report to ArcGIS user
 
 The result is microzone-to-microzone trips and route costs by mode for the build scenario.
