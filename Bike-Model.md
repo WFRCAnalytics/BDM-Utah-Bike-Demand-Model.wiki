@@ -13,7 +13,7 @@ build_bike_trips = total_trips * [
   - Input variables:
     - walk distance 
     - bike generalized cost route utility
-    - walk, bike intrazonal movement term
+    - walk, bike intrazonal trip constant
     - motorized route utility
     - alternative specific constants by trip purpose and income
 
