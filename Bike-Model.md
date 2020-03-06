@@ -28,23 +28,24 @@ These steps are done for the base scenario:
     - trips by mode by time period
     - auto travel time matrix by time period
   - Python script adds z coordinate to every x,y coordinate in the HDF5 data store
-  - Python script disaggregates WFRC model zone-to-zone data to microzones using available data
+  - Python script disaggregates WFRC model zone-to-zone data to microzone-to-microzone using available data
     - including accessibility measures from multimodal network
   - Python script generates walk and bike route costs using multimodal network
 
-The result is microzone to microzone trips and route costs by mode for the base scenario.
+The result is microzone-to-microzone trips and route costs by mode for the base scenario.
 
 These steps are done for a build scenario:
   - User edits the multimodal network in ArcGIS 
-  - ArcGIS export [multimodal network](Multimodal-Network) to CSV files with headers
+  - ArcGIS export multimodal network to CSV files with headers
     - nodes, links, link shapes, transit stops
   - ArcGIS export microzone system to CSV files with headers
     - zones, zone shapes, land use
-  - Python script reads CSV files into pandas DataFrames and store in one HDF5 data store binary file for efficient I/O
+  - Python script reads CSV files into pandas DataFrames and store in one HDF5 data store
   - Python script adds z coordinate to every x,y coordinate in the HDF5 data store
-  - Python script updates the disaggregation of WFRC model zone-to-zone data to microzones using available data
+  - Python script updates the disaggregation of WFRC model zone-to-zone data to microzone-to-microzone using available data
     - including accessibility measures from multimodal network
+  - Python script defines the area of influence for the build scenario in order to only run the route costs for a subarea to save time
   - Python script generates walk and bike route costs using multimodal network
-  - Python script runs incremental logit model using the total base trips, changes in the bike route costs, 
+  - Python script runs incremental logit model using the trips by mode and change in bike route utility 
 
-The result is microzone to microzone trips and route costs by mode for the base scenario.
+The result is microzone-to-microzone trips and route costs by mode for the build scenario.
