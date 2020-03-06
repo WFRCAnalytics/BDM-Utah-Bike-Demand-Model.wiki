@@ -2,8 +2,9 @@
 ...
 
 ## Incremental logit model
-  - build_bike_trips = total_trips * 
-  - (base_bike_trips * exp(build_utility - base_utility) / (base_other_trips + base_bike_trips * exp(build_utility - base_utility))
+build_bike_trips = total_trips * 
+  (base_bike_trips * exp(build_utility - base_utility) / 
+  (base_other_trips + base_bike_trips * exp(build_utility - base_utility))
 
 ## AMBAG incremental logit model terms 
   - walk distance 
