@@ -18,7 +18,7 @@ build_bike_trips = total_trips * [
     - alternative specific constants by trip purpose and income
 
 ## Work flow
-These steps are done for the base scenario:
+Base scenario steps:
   - ArcGIS export [multimodal network](Multimodal-Network) to CSV files with headers
     - nodes, links, link shapes, transit stops
   - ArcGIS export microzone system to CSV files with headers
@@ -36,7 +36,7 @@ These steps are done for the base scenario:
 
 The result is microzone-to-microzone trips and route costs by mode for the base scenario.
 
-These steps are done for a build scenario:
+Build scenario steps:
   - User edits the multimodal network in ArcGIS 
   - ArcGIS export multimodal network to CSV files with headers
     - nodes, links, link shapes, transit stops
