@@ -15,7 +15,7 @@ build_bike_trips = total_trips * [
   - motorized route utility
   - alternative specific constants by trip purpose and income
 
-## Model flow chart
+## Work flow
 These steps are done for the base scenario:
   - ArcGIS export [multimodal network](Multimodal-Network) to CSV files with headers
     - nodes, links, link shapes, transit stops
