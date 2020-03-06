@@ -60,3 +60,7 @@ Build scenario steps:
   - Python script summarizes results and returns report to ArcGIS user
 
 The result is microzone-to-microzone trips and route costs by mode for the build scenario.
+
+## Notes
+  - We'll use this for designing our bike route choice model 
+    - https://pdxscholar.library.pdx.edu/cgi/viewcontent.cgi?article=3707&context=open_access_etds
