@@ -47,15 +47,16 @@ The result is microzone-to-microzone trips and route costs by mode for the base 
 
 Build scenario steps:
   - User edits the multimodal network and/or microzone attribution in ArcGIS 
-  - ArcGIS export multimodal network to CSV files with headers
-    - nodes, links, link shapes, transit stops
-  - ArcGIS export microzone system to CSV files with headers
-    - zones, zone shapes, land use
-  - Python script reads CSV files into pandas DataFrames and store in one HDF5 data store
-  - Python script adds z coordinate to every x,y coordinate in the HDF5 data store
-  - Python script updates the disaggregation of WFRC model zone-to-zone data to microzone-to-microzone
-    - using microzone land use
-    - including accessibility measures from multimodal network
+  - Runs similar data processing steps as in the base scenario:
+    - ArcGIS export multimodal network to CSV files with headers
+      - nodes, links, link shapes, transit stops
+    - ArcGIS export microzone system to CSV files with headers
+      - zones, zone shapes, land use
+    - Python script reads CSV files into pandas DataFrames and store in one HDF5 data store
+    - Python script adds z coordinate to every x,y coordinate in the HDF5 data store
+    - Python script updates the disaggregation of WFRC model zone-to-zone data to microzone-to-microzone
+      - using microzone land use
+      - including accessibility measures from multimodal network
   - Python script defines the area of influence for the build scenario in order to only run the route costs for a subarea to save time
   - Python script generates microzone-to-microzone walk and bike route costs using multimodal network
   - Python script runs incremental logit model using the trips by mode and change in bike route utility 
