@@ -1,1 +1,3 @@
-Welcome to the wfrc_bike_model wiki!
+## Model flow chart
+  - Start ArcGIS
+  - Export [multimodal network](Multimodal-Network)
