@@ -22,7 +22,7 @@ build_bike_trips = total_trips * [
       - number of turns
       - total gain in elevation      
     - walk, bike intrazonal trip flag
-    - motorized route utility
+    - motorized route utility (travel time)
     - alternative specific constants by trip purpose and income
 
 ## Work flow
