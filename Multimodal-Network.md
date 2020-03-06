@@ -1,4 +1,4 @@
-https://wfrc.org/programs/active-transportation/#1581378106287-e0deb138-5010
+Data set at https://wfrc.org/programs/active-transportation/#1581378106287-e0deb138-5010
 
 ## Tables 
   - TransitStops (point)
