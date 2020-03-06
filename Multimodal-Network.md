@@ -1,0 +1,79 @@
+https://wfrc.org/programs/active-transportation/#1581378106287-e0deb138-5010
+
+## Tables 
+  - TransitStops (point)
+  - Trip ID
+  - Route ID
+  - NetworkDataset_ND_Junctions (point)
+  - This appears to be a set of all network nodes
+  - TransitRoutes (line)
+  - Trip ID
+  - Route ID
+  - # stops
+  - Transit Time (s)
+  - Route Type (e.g. commuter rail)
+  - PedNetwork (line)
+  - Length (m)
+  - Auto Network (bool)
+  - Ped Network (bool)
+  - Bike Network (bool)
+  - Connector Network (bool)
+  - Auto Time (s)
+  - Pedestrian Time (s)
+  - Bike Time (s)
+  - Oneway (bool)
+  - Road Class
+  - AADT
+  - AADT Year
+  - ConnectorNetwork (line)
+  - Length (m)
+  - Auto Network (bool)
+  - Ped Network (bool)
+  - Bike Network (bool)
+  - Connector Network (bool)
+  - Auto Time (s)
+  - Pedestrian Time (s)
+  - Bike Time (s)
+  - Oneway (bool)
+  - Road Class
+  - AADT
+  - AADT Year
+  - AutoNetwork (line)
+  - Length (m)
+  - Auto Network (bool)
+  - Ped Network (bool)
+  - Bike Network (bool)
+  - Connector Network (bool)
+  - Auto Time (s)
+  - Pedestrian Time (s)
+  - Bike Time (s)
+  - Oneway (bool)
+  - Road Class
+  - AADT
+  - AADT Year
+  - BikeNetwork (line)
+  - Length (m)
+  - Auto Network (bool)
+  - Ped Network (bool)
+  - Bike Network (bool)
+  - Connector Network (bool)
+  - Auto Time (s)
+  - Pedestrian Time (s)
+  - Bike Time (s)
+  - Oneway (bool)
+  - Road Class
+  - AADT
+  - AADT Year
+  - BikePedAuto (line)
+  - Length (m)
+  - Auto Network (bool)
+  - Ped Network (bool)
+  - Bike Network (bool)
+  - Connector Network (bool)
+  - Auto Time (s)
+  - Pedestrian Time (s)
+  - Bike Time (s)
+  - Oneway (bool)
+  - Road Class
+  - AADT
+  - AADT Year
