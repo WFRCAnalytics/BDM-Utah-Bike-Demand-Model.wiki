@@ -1,6 +1,4 @@
 # Bike Model
-
-## Overview
 This is the draft WFRC bike model design.
 
 ## Incremental logit bike demand model
