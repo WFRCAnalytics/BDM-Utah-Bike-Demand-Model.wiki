@@ -8,12 +8,14 @@ build_bike_trips = total_trips * [
   (base_other_trips + base_bike_trips * exp(build_utility - base_utility) ]
 ```
 
-## AMBAG incremental logit bike demand model terms 
-  - walk distance 
-  - bike generalized cost route utility
-  - walk, bike intrazonal movement term
-  - motorized route utility
-  - alternative specific constants by trip purpose and income
+## AMBAG incremental logit bike demand model
+  - Runs at the zone-to-zone level
+  - Input variables:
+    - walk distance 
+    - bike generalized cost route utility
+    - walk, bike intrazonal movement term
+    - motorized route utility
+    - alternative specific constants by trip purpose and income
 
 ## Work flow
 These steps are done for the base scenario:
