@@ -46,7 +46,7 @@ Base scenario steps:
 The result is microzone-to-microzone trips and route costs by mode for the base scenario.
 
 Build scenario steps:
-  - User edits the multimodal network in ArcGIS 
+  - User edits the multimodal network and/or microzone attribution in ArcGIS 
   - ArcGIS export multimodal network to CSV files with headers
     - nodes, links, link shapes, transit stops
   - ArcGIS export microzone system to CSV files with headers
