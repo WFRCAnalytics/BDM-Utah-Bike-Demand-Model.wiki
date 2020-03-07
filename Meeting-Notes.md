@@ -20,5 +20,4 @@
  - @RSG review network routing toolkit options to inform what we can do for network routing 
  - @RSG draft generalized cost approach given data and AMBAG and/or Broach understanding of network routing
  - @Bert continue building microzones
- - After we get network modeling approach sorted out, we'll turn to microzone data allocation 
- - 
+ - After we get network modeling approach sorted out, we'll turn to microzone data allocation
