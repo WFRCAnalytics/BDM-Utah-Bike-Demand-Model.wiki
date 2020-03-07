@@ -3,6 +3,8 @@ This is the draft WFRC bike model design.
 
 ## Incremental logit bike demand model
   - Runs at the zone-to-zone level
+  - Runs for bike, walk, and motorized (auto) trips
+  - Example equation
 ```
 build_bike_trips = total_trips * [
   (base_bike_trips * exp(build_utility - base_utility) / 
