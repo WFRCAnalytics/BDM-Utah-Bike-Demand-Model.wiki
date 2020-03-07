@@ -67,4 +67,4 @@ Build scenario steps:
 The result is microzone-to-microzone trips and route costs by mode for the build scenario.
 
 ## Notes
-  - This [dissertation](https://pdxscholar.library.pdx.edu/cgi/viewcontent.cgi?article=3707&context=open_access_etds) will inform our design of the bike route choice model 
+  - This [dissertation](https://pdxscholar.library.pdx.edu/cgi/viewcontent.cgi?article=3707&context=open_access_etds) may inform our design of the bike route choice model as well
