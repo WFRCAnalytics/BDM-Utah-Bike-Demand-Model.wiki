@@ -10,3 +10,15 @@
  - Share model design sketch / outline ahead of time
  - Can share reading assignments / background info with WFRC as well
  - WFRC wants to keep this [page]( https://wfrc.org/programs/active-transportation/#1581378106287-e0deb138-5010) up-to-date for regional stakeholders
+
+## 03/06/20
+ - Added tool [design and work flow page](Home)
+ - Added [Multimodal-Network](Multimodal-Network) page
+ - @Ben add needs analysis inline to the work flow steps
+ - Likely going to plumb up an AMBAG style approach to get system up and running and then improve components as we can
+ - @Bert work on ArcGIS data to Pandas DataFrame export
+ - @RSG review network routing toolkit options to inform what we can do for network routing 
+ - @RSG draft generalized cost approach given data and AMBAG and/or Broach understanding of network routing
+ - @Bert continue building microzones
+ - After we get network modeling approach sorted out, we'll turn to microzone data allocation 
+ - 
