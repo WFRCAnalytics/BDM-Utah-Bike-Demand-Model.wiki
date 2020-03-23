@@ -21,3 +21,19 @@
  - @RSG draft generalized cost approach given data and AMBAG and/or Broach understanding of network routing
  - @Bert continue building microzones
  - After we get network modeling approach sorted out, we'll turn to microzone data allocation
+
+## 03/20/20
+  - Talked through [ambag bike model code and example](https://github.com/RSGInc/ambag_bike_model) (invitation only)
+  - @WFRC to get familiar with and think about getting the multimodal network (MMN) into the required format
+  - https://sqlitebrowser.org/ for SQLite DB viewer
+  - Discussed improvements to modernize the code base:
+    - Wrap with pandas
+    - Move settings to settings file such as yaml
+    - Move from SQLite to pandas hdf5 data store
+    - Add comments
+    - Replace network class with an open source option such as networkx, pandana, scipy.sparse.csgraph
+  - @RSG to draft modernization plan
+    - Tentatively agreed to keep network class for now and make pandas, yaml updates
+  - Will not re-estimate bike route coefficients in this phase since no data and too much work
+    - Maybe just replace AMBAG generalized cost with MMN impedance for now?
+    - 2012 HH travel survey oversampled bike but market as grown since then; next survey 2022
