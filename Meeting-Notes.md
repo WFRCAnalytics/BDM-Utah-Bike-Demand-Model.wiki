@@ -12,7 +12,7 @@
     - Tentatively agreed to keep network class for now and make pandas, yaml updates
   - Will not re-estimate bike route coefficients in this phase since no data and too much work
     - Maybe just replace AMBAG generalized cost with MMN impedance for now?
-    - 2012 HH travel survey oversampled bike but market as grown since then; next survey 2022
+    - 2012 HH travel survey oversampled bike but market has grown since then; next survey 2022
 ## 03/06/20
  - Added tool [design and work flow page](Home)
  - Added [Multimodal-Network](Multimodal-Network) page
