@@ -1,5 +1,5 @@
 # Bike Model
-This is the draft WFRC bike model design.
+This is the draft Utah bike demand model design.
 
 ## Incremental logit bike demand model
   - Runs at the zone-to-zone level
