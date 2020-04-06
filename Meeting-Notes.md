@@ -25,7 +25,7 @@
  - After we get network modeling approach sorted out, we'll turn to microzone data allocation
 
 ## 02/24/20
- - Create this GitHub site for code, docs, and data.  Create a [separate repo](https://github.com/RSGInc/wfrc_bike_model_data) for data.
+ - Create this GitHub site for code, docs, and data.
  - Use GitHub [project boards](https://help.github.com/en/github/managing-your-work-on-github/about-project-boards) for PM
  - Setup bi-weekly meetings on Friday, starting 3/6 at 2:30
  - @RSG start with model design memo / outline
