@@ -1,4 +1,4 @@
-# Bike Model
+# Bike Demand Model
 This is the draft Utah bike demand model design.
 
 ## Incremental logit bike demand model
