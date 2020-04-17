@@ -1,4 +1,4 @@
-## Bike Model
+## Bike Demand Model
   - [[Home]]
   - [[Meeting Notes|Meeting-Notes]]
   - [[Multimodal Network|Multimodal-Network]]
