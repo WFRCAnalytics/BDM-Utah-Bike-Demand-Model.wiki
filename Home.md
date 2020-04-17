@@ -1,6 +1,4 @@
-# Bike Demand Model
-
-## Work flow
+## Tool work flow
 Base scenario steps:
   - ArcGIS export [multimodal network](Multimodal-Network) to CSV files with headers
     - nodes, links, link shapes, transit stops
