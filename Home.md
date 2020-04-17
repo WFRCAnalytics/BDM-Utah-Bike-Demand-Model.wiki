@@ -1,31 +1,4 @@
 # Bike Demand Model
-This is the draft Utah bike demand model design.
-
-## Incremental logit bike demand model
-  - Runs at the zone-to-zone level
-  - Runs for bike, walk, and motorized (auto) trips
-  - Example equation
-```
-build_bike_trips = total_trips * [
-  (base_bike_trips * exp(build_utility - base_utility) / 
-  (base_other_trips + base_bike_trips * exp(build_utility - base_utility) ]
-```
-
-## AMBAG incremental logit bike demand model
-  - Runs at the zone-to-zone level
-  - Input variables:
-    - walk distance 
-    - bike generalized cost route utility
-      - distance
-      - distance on bike lanes
-      - distance on bike routes
-      - distance on arterials without bike lanes
-      - distance on bike paths
-      - number of turns
-      - total gain in elevation      
-    - walk, bike intrazonal trip flag
-    - motorized route utility (travel time)
-    - alternative specific constants by trip purpose and income
 
 ## Work flow
 Base scenario steps:
@@ -65,6 +38,3 @@ Build scenario steps:
   - Python script summarizes results and returns report to ArcGIS user
 
 The result is microzone-to-microzone trips and route costs by mode for the build scenario.
-
-## Notes
-  - This [dissertation](https://pdxscholar.library.pdx.edu/cgi/viewcontent.cgi?article=3707&context=open_access_etds) may inform our design of the bike route choice model as well
