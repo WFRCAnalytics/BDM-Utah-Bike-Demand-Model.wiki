@@ -25,4 +25,16 @@ build_bike_trips = total_trips * [
     - alternative specific constants by trip purpose and income
 
 ## Estimating zone-to-zone travel demand
-  - dd
+  - Start with WFRC taz-to-taz trip mode estimates and utilities by mode
+  - Allocate / revise based on [microzone attributes](https://docs.google.com/document/d/1VH4y6BAGkAWKMJhbiSxFjRP7sDqXFYL6TGGZ8MtT05U/edit?ts=5e8e9128) (invite only):
+    - SocioEconomic: population, households
+    - Occupational: employment by sector, school enrollment
+    - Other attractions: grocery, parks, community centers & rec centers
+    - Route Infrastructure: composite workplace bike ATO, network quality and completeness (Level of Traffic Stress), elevation
+    - Accessibility: transit stop nearby, bike share nearby
+    - Physical: area, density
+  - By market segment, such as:
+    - 1 - Nearly all riders
+    - 2 - Most adults
+    - 3 - Confident cyclists
+    - 4 - Only the most confident
