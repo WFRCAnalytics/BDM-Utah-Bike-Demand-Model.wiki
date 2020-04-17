@@ -8,7 +8,9 @@ build_bike_trips = total_trips * [
 
 ## Start with the AMBAG incremental logit bike demand model
   - Runs at the zone-to-zone level
-  - Input variables:
+  - Requires zone-to-zone trips
+  - Required zone-to-zone utilities by mode
+  - Input network variables:
     - walk distance 
     - bike generalized cost route utility
       - distance
