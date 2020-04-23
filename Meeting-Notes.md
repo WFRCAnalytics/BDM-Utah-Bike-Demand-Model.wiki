@@ -5,9 +5,7 @@
      - Seed trips from the regional model and then allocate to microzones
      - Concern about the quality of the regional model estimates
      - Discussed some other resources
-        - F&P bike demand potential work
-          - http://wfrc.maps.arcgis.com/home/webmap/viewer.html?webmap=8ca837a9d3ff4b1299468e40b3eac383 
-          - https://docs.google.com/document/d/1s3qtb-Vymga4SBBPvyOkWiWGESdp_zuCseCOLCSqcWk/edit?usp=sharing
+        - F&P [bike demand potential](https://docs.google.com/document/d/1s3qtb-Vymga4SBBPvyOkWiWGESdp_zuCseCOLCSqcWk/edit?usp=sharing) work and [map](http://wfrc.maps.arcgis.com/home/webmap/viewer.html?webmap=8ca837a9d3ff4b1299468e40b3eac383)
           - @Bert talk with Nicole to learn more
         - 2012 regional travel survey (which had a bike oversample)
         - Another idea is to start with regional model bike productions by zone and allocate to microzones (and destinations) using a buffering/accessibility approach using the bike gen cost network
