@@ -1,3 +1,31 @@
+## 04/17/20
+  - Demand estimation design/plan
+     - Discussed new [wiki page](https://github.com/WFRCAnalytics/utah_bike_demand_model/wiki/Travel-Demand-Estimation-Design)
+     - Plan to start from the regional travel demand model for estimates of total bike trips and bike, walk, car mode elasticities by OD
+     - Seed trips from the regional model and then allocate to microzones
+     - Concern about the quality of the regional model estimates
+     - Discussed some other resources
+        - F&P bike demand potential work
+          - http://wfrc.maps.arcgis.com/home/webmap/viewer.html?webmap=8ca837a9d3ff4b1299468e40b3eac383 
+          - https://docs.google.com/document/d/1s3qtb-Vymga4SBBPvyOkWiWGESdp_zuCseCOLCSqcWk/edit?usp=sharing
+          - @Bert talk with Nicole to learn more
+        - 2012 regional travel survey (which had a bike oversample)
+        - Another idea is to start with regional model bike productions by zone and allocate to microzones (and destinations) using a buffering/accessibility approach using the bike gen cost network
+    - @RSG/WFRC to start working on design now and provide official data request
+    - Data structures needed:
+      - Regional travel demand model trip and mode utility matrices
+      - MAZ data file with land use data - pop, employment, acres, enrollment, parks, etc...
+      - Bike network (which we already have)
+  - Model setup
+    - Discussed [template setup](https://github.com/WFRCAnalytics/utah_bike_demand_model)
+    - We agreed to run the tool from a python script with a main entry point and command line arguments
+    - Add a script for each independent model step
+    - @Josh to add network export script
+    - @Josh create a wiki FAQ page
+    - @Ben update bat file
+  - Network
+    - Elevations already in the network export from ArcGIS
+
 ## 04/03/20
   - Code modernization
     - Talked through [modernization effort](https://github.com/RSGInc/ambag_bike_model/pull/1) (invitation only) for our starting point software, the ambag bike model code 
