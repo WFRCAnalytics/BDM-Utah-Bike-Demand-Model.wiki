@@ -1,4 +1,4 @@
-## 04/30/20
+## 04/29/20
  
   - Local bike demand model
     - Regional travel demand model not the best starting point for bike trip generation
