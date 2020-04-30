@@ -1,3 +1,28 @@
+## 04/30/20
+ 
+  - Local bike demand model
+    - Regional travel demand model not the best starting point for bike trip generation
+      - Too aggregate, not enough land use and bike network detail
+      - HH travel survey doesn’t have enough bike trips for reliable model estimation
+      - Doesn’t have bike recreation trips
+    - Can use ACS commute data for work-related bike demand
+      - Other utilitarian travel such as shop and school is similar
+    - Recreation trips and weekend trips data like Strava is likely unreliable
+    - Want to make use of future wealth of bike counters being installed
+    - Want bike accessibilities model to inform the regional travel model
+    - In summary, insufficient bundle of data to estimate a local model right now
+  - Start with another region’s model
+    - Instead, can we transfer a model from another region?
+    - Sacramento has a new smartphone survey and detailed parcel and bike network model data
+    - Let’s maybe estimate a bike trip generation model for Sacramento and then transfer to Utah
+    - It will seed the framework for this model and can be locally modified/extended/calibrated/validated
+    - San Diego and San Francisco have good data as well
+    - Mark to think about options and get back to us
+  - Next steps
+    - @Mark to think about options and get back to us
+    - @Bert look into bike intercept surveys and count data
+    - Plan to have Friday meeting
+
 ## 04/17/20
   - Demand estimation design/plan
      - Discussed new [wiki page](https://github.com/WFRCAnalytics/utah_bike_demand_model/wiki/Travel-Demand-Estimation-Design)
