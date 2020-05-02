@@ -14,6 +14,7 @@
       - parks, trailheads, etc.
     - Will include Census JTW commute mode as well
     - Proximity variables
+      - Distance to rail, bus, grocery, etc.
       - We will calculate these using netbuffer
       - 5 miles to rail, 1 miles to bus
       - Will create a POI.csv with fields - poi_name,x,y,score
