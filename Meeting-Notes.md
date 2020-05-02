@@ -1,3 +1,23 @@
+## 05/01/20
+ 
+  - Bike trip generation model
+    - Mark looked into the Sacramento data and it looks promising
+    - Mark got verbal ok from SACOG to use the data; just needs to sign NDA
+    - @Mark to start working on model design
+  - Impact area zones
+    - Talked through feature described [here](https://github.com/RSGInc/micromobility_toolset/issues/3)
+    - Given our new bike trip generation model, most of the modernization effort for the AMBAG model can still be used
+    - @Blake to start on feature improvement next week
+  - Microzone data
+    - Bert working on generating the data
+    - Will score recreation opportunities with a 1 to 5 score
+      - parks, trailheads, etc.
+    - Will include Census JTW commute mode as well
+    - Proximity variables
+      - We will calculate these using netbuffer
+      - 5 miles to rail, 1 miles to bus
+      - Will create a POI.csv with fields - poi_name,x,y,score
+
 ## 04/29/20
  
   - Local bike demand model
