@@ -1,3 +1,25 @@
+## 05/15/20
+ 
+  - Bike demand model
+    - Mark discussed design memo
+    - NDA signed so ok to share with WFRC
+    - 3 step model - bike generation, distribution, assignment/routing
+    - Want to switch from SACOG to WFRC analysis as soon as possible
+    - Estimating and transferring bike generation is easy
+    - Can simply trip distribution by using a gravity model instead of destination choice
+    - Will use Broach gen costs being used in LA and/or Hood gen costs being used in AMBAG
+    - Reviewed SACOG survey bike trip summaries
+    - Just doing step 1 and 2 with SACOG
+    - @Mark make a few edits and share with project team
+  - Microzone data
+    - 20k zones
+    - Draft data set in repo
+    - @Josh add metadata to repo/wiki
+    - Continue to add more fields - open space, transit stop, income distributions
+    - Planning for updated data set by next call
+  - No work on impact area zones feature but plan to start soon
+  - Meeting move to Fridays at 9 Pacific
+
 ## 05/01/20
  
   - Bike trip generation model
