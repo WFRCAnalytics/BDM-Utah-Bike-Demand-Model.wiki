@@ -1,3 +1,26 @@
+## 05/29/20
+ 
+  - Bike demand model
+    - Going to use existing SACOG parcel data and bike network and costs to minimize creating new data sets
+    - Will need to assert some stuff anyway so best to get the structure and basic model developed and then transfer to WFRC
+    - @Mark plan to have draft model by next call June 12th 
+  - Impact area software updates
+    - Diff'ing build versus base network and zone changes is working
+    - Easier to use network distances than straightline distances
+    - Made some updates to the base/build directories to be more intuitive
+    - After we get the bike trip generation model programmed and the Utah example working, maybe we switch the network package to something more modern?
+    - @Blake soon finish feature updates
+  - Utah data
+    - Network needed bike facilities codes so being added
+    - Added park score, school code, trail head, LRT in zone, and commuter rail in zone attributes
+    - Still working on student housing and lifecycle data - persons by age, income, family size, etc.
+    - Need to add meta data
+    - @Josh soon finish meta data, network, and maz data
+    - @Mark review meta data and consistency/revisions versus SACOG data
+    - @Blake to setup Utah example with existing software once data ready
+  - Project admin / schedule
+    - @Ben review budget at end of May and estimate hours for Mark, Blake, and Ben for June (and into July if needed)
+
 ## 05/15/20
  
   - Bike demand model
