@@ -1,3 +1,21 @@
+## 06/12/20
+  - About $40k remaining in budget so we will spillover into July
+  - Mark shared bike demand model design
+     - trip generation regression model at maz level using demographics and accessibilities
+     - for sacog, we'll use straight line distances, but for wfrc, we'll use network distances (this saves us creating network-based measures for sacog before we transfer the model)
+     - we'll use distance decay logistics curves
+     - we want weekend trips too
+   - @Mark finish memo and estimate model next week; @Ben review and help finish memo
+   - @Josh compare WFRC network to LADOT network attributes for routing 
+   - For now just best bike path by purpose (but could add more user categories later)
+   - Land use data 
+      - Josh continuing to make updates
+      - Add income by bin and total jobs
+      - @Mark helping finalize the data needs
+   - Add @Chad to next meeting
+   - @Josh start gathering count data for eventual joining to the network
+   - Discuss Strava data needs with @Bert 
+
 ## 05/29/20
  
   - Bike demand model
