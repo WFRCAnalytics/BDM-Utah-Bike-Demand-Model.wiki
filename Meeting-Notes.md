@@ -6,6 +6,7 @@
      - we'll use distance decay logistics curves
      - we want weekend trips too
    - @Mark finish memo and estimate model next week; @Ben review and help finish memo
+   - @Blake start programming the following week
    - @Josh compare WFRC network to LADOT network attributes for routing 
    - For now just best bike path by purpose (but could add more user categories later)
    - Land use data 
