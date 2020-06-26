@@ -7,7 +7,7 @@
     - Will have some additional asserted variables for WFRC such as buffers for bike paths/trails
     - @Mark will assert the bike trip distribution model by mid next week
     - Let's not do random sampling of destinations to start; if runtimes are an issue then this may be added/needed
-    - What is a bike boulevard? Let's compare to the WFRC bike network coding options and sync-up
+    - What is a bike boulevard? Let's compare to the WFRC bike network coding and reconcile
     - Can we join node control data from OSM?
     - Need to update the project wiki design pages now 
   - Data
