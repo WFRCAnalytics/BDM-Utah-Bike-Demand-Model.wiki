@@ -16,7 +16,7 @@
     - Updated group quarters data
     - @Josh update data this week
   - Programming
-    - Working on implementing the trip generation and distribution model 
+    - @Blake working on implementing the trip generation and distribution model 
 
 ## 06/12/20
   - About $40k remaining in budget so we will spillover into July
