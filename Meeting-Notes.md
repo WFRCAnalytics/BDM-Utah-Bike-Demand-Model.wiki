@@ -9,7 +9,7 @@
     - Let's not do random sampling of destinations to start; if runtimes are an issue then this may be added/needed
     - What is a bike boulevard? Let's compare to the WFRC bike network coding and reconcile
     - Can we join node control data from OSM?
-    - Need to update the project wiki design pages now 
+    - Need to update the project wiki design pages once memo ready
   - Data
     - Households by income group data and enrollment data from TDM now joined to the data
     - Updated trail head scoring system
