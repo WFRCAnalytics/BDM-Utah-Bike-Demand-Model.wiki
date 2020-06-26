@@ -14,7 +14,7 @@
     - Households by income group data and enrollment data from TDM now joined to the data
     - Updated trail head scoring system
     - Updated group quarters data
-    - @Josh updated data this week
+    - @Josh update data this week
   - Programming
     - Working on implementing the trip generation and distribution model 
 
