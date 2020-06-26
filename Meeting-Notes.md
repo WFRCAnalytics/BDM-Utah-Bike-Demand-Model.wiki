@@ -1,3 +1,23 @@
+## 06/26/20
+  - Design
+    - Mark reviewed bike demand model design memo
+    - Noted some differences between the SACOG region and data and the WFRC application
+    - @Mark will make some updates to trip gen model based on WFRC comments and test log-linear version too to avoid negatives
+    - @Mark will estimate a weekend model
+    - Will have some additional asserted variables for WFRC such as buffers for bike paths/trails
+    - @Mark will assert the bike trip distribution model by mid next week
+    - Let's not do random sampling of destinations to start; if runtimes are an issue then this may be added/needed
+    - What is a bike boulevard? Let's compare to the WFRC bike network coding options and sync-up
+    - Can we join node control data from OSM?
+    - Need to update the project wiki design pages now 
+  - Data
+    - Households by income group data and enrollment data from TDM now joined to the data
+    - Updated trail head scoring system
+    - Updated group quarters data
+    - @Josh updated data this week
+  - Programming
+    - Working on implementing the trip generation and distribution model 
+
 ## 06/12/20
   - About $40k remaining in budget so we will spillover into July
   - Mark shared bike demand model design
