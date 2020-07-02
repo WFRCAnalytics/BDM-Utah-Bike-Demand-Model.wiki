@@ -1,4 +1,6 @@
-Data set at https://wfrc.org/programs/active-transportation/#1581378106287-e0deb138-5010
+Data set at:  
+https://wfrc.org/programs/active-transportation/#1581378106287-e0deb138-5010  
+https://gis.utah.gov/data/transportation/street-network-analysis/  
 
 ## Tables 
   - TransitStops (point)
