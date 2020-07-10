@@ -7,7 +7,7 @@
       - switch to LADOT generalized cost
     - Next steps
       - verify revisions once nhb working
-      - swtich to wfrc data
+      - switch to wfrc data
       - update gen cost for LADOT, see existing code [here](https://github.com/RSGInc/micromobility_toolset/blob/master/micromobility_toolset/utils/network.py#L684)
   - WFRC data
     - Josh generated a new network and @Josh add to repo
