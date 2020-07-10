@@ -5,15 +5,15 @@
       - non-home-based trips
       - switch to WFRC data
       - switch to LADOT generalized cost
-    - Next steps
+    - Next steps for @Blake
       - verify revisions once nhb working
       - switch to WFRC data
-      - update gen cost for LADOT, see existing code [here](https://github.com/RSGInc/micromobility_toolset/blob/master/micromobility_toolset/utils/network.py#L684)
+      - update and better parameterize gen cost calculations for LADOT approach, see existing code [here](https://github.com/RSGInc/micromobility_toolset/blob/master/micromobility_toolset/utils/network.py#L684)
   - WFRC data
-    - Josh generated a new network and @Josh add to repo
+    - @Josh generated a new network and needs to add to the repository
     - @Josh add CSV version of microzone data table
     - @Josh add a network node ID to each microzone in the microzone table
-    - @Josh add [LADOT network variables](https://github.com/RSGInc/ladot_analysis_dataprep)
+    - @Josh add [LADOT network variables](https://github.com/RSGInc/ladot_analysis_dataprep).  Basically create a link variable for each required link variable and any link related data for the turn attributes as well.
 
 ## 06/26/20
   - Design
