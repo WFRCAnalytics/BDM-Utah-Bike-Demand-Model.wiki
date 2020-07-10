@@ -1,3 +1,20 @@
+## 07/10/20
+  - Design and programming  
+    - Updated design memo in, discuss some remaining questions with @Bert next time
+    - Programming of updated design coming along.  Still to do:
+      - non-home-based trips
+      - switch to wfrc data
+      - switch to LADOT generalized cost
+    - Next steps, 
+      - verify revisions with nhb work
+      - swtich to wfrc data
+      - update gen cost for LADOT, see existing code [here](https://github.com/RSGInc/micromobility_toolset/blob/master/micromobility_toolset/utils/network.py#L684)
+  - WFRC data
+    - Josh generated a new network and @Josh add to repo
+    - @Josh add CSV version of microzone data table
+    - @Josh add a network node ID to each microzone in the microzone table
+    - @Josh add [LADOT network variables](https://github.com/RSGInc/ladot_analysis_dataprep)
+
 ## 06/26/20
   - Design
     - Mark reviewed bike demand model design memo
