@@ -3,11 +3,11 @@
     - Updated design memo; discuss some remaining questions with @Bert next time
     - Programming of updated design coming along.  Trip gen and dist working.  Still to do:
       - non-home-based trips
-      - switch to wfrc data
+      - switch to WFRC data
       - switch to LADOT generalized cost
     - Next steps
       - verify revisions once nhb working
-      - switch to wfrc data
+      - switch to WFRC data
       - update gen cost for LADOT, see existing code [here](https://github.com/RSGInc/micromobility_toolset/blob/master/micromobility_toolset/utils/network.py#L684)
   - WFRC data
     - Josh generated a new network and @Josh add to repo
