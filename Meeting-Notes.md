@@ -1,7 +1,7 @@
 ## 07/10/20
   - Design and programming  
     - Updated design memo; discuss some remaining questions with @Bert next time
-    - Programming of updated design coming along.  Still to do:
+    - Programming of updated design coming along.  Trip gen and dist working.  Still to do:
       - non-home-based trips
       - switch to wfrc data
       - switch to LADOT generalized cost
