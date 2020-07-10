@@ -6,7 +6,7 @@
       - switch to wfrc data
       - switch to LADOT generalized cost
     - Next steps
-      - verify revisions with nhb work
+      - verify revisions once nhb working
       - swtich to wfrc data
       - update gen cost for LADOT, see existing code [here](https://github.com/RSGInc/micromobility_toolset/blob/master/micromobility_toolset/utils/network.py#L684)
   - WFRC data
