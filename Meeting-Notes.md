@@ -1,6 +1,6 @@
 ## 07/10/20
   - Design and programming  
-    - Updated design memo in, discuss some remaining questions with @Bert next time
+    - Updated design memo; discuss some remaining questions with @Bert next time
     - Programming of updated design coming along.  Still to do:
       - non-home-based trips
       - switch to wfrc data
