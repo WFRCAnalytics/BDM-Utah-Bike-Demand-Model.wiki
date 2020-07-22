@@ -1,3 +1,28 @@
+## 07/22/20
+  - Programming
+    - Code mostly done now
+    - Switched over to LADOT understanding of network and costs
+    - Switched to WFRC test data
+    - Will finish up with updated data from Josh
+    - Plan to push to micromobility toolset repo and then utah bike demand model repo
+    - Will update run scripts and docs and hopefully include the full test example as well
+  - Data 
+    - Josh working through Blake's request
+    - We'll use the park score as a park count
+    - We'll use park acres
+    - We'll use link slope percent (and the software will bin it)
+    - Josh add zone mixed use variable to zone data prep script
+    - Next data release by end of week
+  - Version one
+    - Blake test everything all together next week and share with me and Josh for testing
+  - Admin
+    - Around $12k to $10k remaining
+    - Plan to get version one done and then stop and discuss what to do with remaining budget
+    - Ideas on the list:
+      - Weekend trips, long distance rec trips
+      - Idea to create external microzones with additional network links inside for different rec trips options - 10, 20, 30 mile loop trip
+      - Additional software features
+
 ## 07/10/20
   - Design and programming  
     - Updated design memo; discuss some remaining questions with @Bert next time
