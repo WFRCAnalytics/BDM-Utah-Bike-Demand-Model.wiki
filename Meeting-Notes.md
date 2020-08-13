@@ -1,3 +1,22 @@
+## 08/13/20
+  - Project admin
+    - Probably around $8k budget remaining
+    - We will prioritize how to spend remaining funds as we go
+  - First version comments / improvements
+    - Model running at WFRC
+    - Runtimes slow for all zones with 15 mi max distance
+    - Trip distances are too long, 11.4 mi on average
+    - @Josh to re-run with ~5 mi and report updated results since this should help
+    - Testing the impact area buffer feature is low priority
+    - Network routing not great, seems to like shortest path too much
+  - Network routing and input configuration
+    - @Josh is going to add updated bike_blvd, bike_path, and bike_lane attrs to the input links
+    - @Blake update the configs/runner to use the new attributes
+    - @Blake going to add a timestamped logger to the model
+    - @Blake going to look into using max_dist instead of max_cost for trip distribution. Also maybe purpose-specific max_dist values
+  - Model design
+    - @Mark is going to look into weekend coefficients since Bert is mostly interested in monthly volume, not daily
+
 ## 07/22/20
   - Programming
     - Code mostly done now
