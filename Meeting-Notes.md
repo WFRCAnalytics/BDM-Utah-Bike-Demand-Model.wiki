@@ -6,7 +6,7 @@
     - Model running at WFRC
     - Runtimes slow for all zones with 15 mi max distance
     - Trip distances are too long, 11.4 mi on average
-    - @Josh to re-run with ~5 mi and report updated results since this should help
+    - @Josh to re-run with ~5 mi and report updated results since this should help with trip lengths
     - Testing the impact area buffer feature is low priority
     - Network routing not great, seems to like shortest path too much
   - Network routing and input configuration
