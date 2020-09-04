@@ -16,7 +16,7 @@
   - Project admin 
     - About $2k budget remaining
     - Next meeting 9/18 likely the last
-    - Project will pause will completion of this phase and @Bert will try to spin-up a second phase
+    - Project will pause with completion of this phase and @Bert will try to spin-up a second phase
 
 ## 08/13/20
   - Project admin
