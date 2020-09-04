@@ -1,3 +1,23 @@
+## 09/04/20
+  - Model up and running at WFRC and produces reasonable results
+  - University trips and recreation long trips need work
+  - @Blake fix these items now:
+    - Make sure productions and attractions are written correctly and not flipped
+    - Replace NAs (blanks) in output files with 0s
+    - Write the buffered zone variables to output CSV files for debugging
+  - @Mark draft a brief recreation long improvements plan:
+    - Revised network and land use coding setup - extra zones and links in mile increments in canyons
+    - Revised gen cost / routing setup
+    - Revised trip gen setup
+    - Revised trip distribution setup
+    - Also likely add a non-commute gen cost / routing setup as well for non-commute (and non-rec-long) trips
+  - @WFRC to test software improvements and summarize results ahead of next meeting
+    - Including testing some changes to the distribution attraction variables and plotting the buffer variables
+  - Project admin 
+    - About $2k budget remaining
+    - Next meeting 9/18 likely the last
+    - Project will pause will completion of this phase and @Bert will try to spin-up a second phase
+
 ## 08/13/20
   - Project admin
     - Probably around $8k budget remaining
