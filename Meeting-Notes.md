@@ -3,7 +3,7 @@
   - This is our last call and we'll bill out for this phase
   - Bert going to share progress with stakeholders and invite us to a meeting
   - Blake update readme to describe all outputs and check on rec_oth and sch_univ blank fields
-  - Mark draft next steps notes
+  - Mark draft next steps memo
     - weekend travel factors
     - trip gen include bike infrastructure
     - cost function improvements for long distance rec
