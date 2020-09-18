@@ -1,5 +1,5 @@
 ## 09/18/20
-  - Model results are looking good, thanks Josh for all the great analysis
+  - Model results are looking good, thanks Josh for the analysis
   - This is our last call and we'll bill out for this phase
   - Bert going to share progress with stakeholders and invite us to a meeting
   - Blake update readme to describe all outputs and check on rec_oth and sch_univ blank fields
