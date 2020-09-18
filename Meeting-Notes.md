@@ -1,3 +1,18 @@
+## 09/18/20
+  - Model results are looking good, thanks Josh for all the great analysis
+  - This is our last call and we'll bill out for this phase
+  - Bert going to share progress with stakeholders and invite us to a meeting
+  - Blake update readme to describe all outputs and check on rec_oth and sch_univ blank fields
+  - Mark draft next steps memo
+    - weekend travel factors
+    - trip gen include bike infrastructure
+    - cost function improvements for long distance rec
+    - validate with observed data
+    - route building improvements / saving routes
+  - Josh create bike demand (omaz-dmaz) matrix to travel model (otaz-dtaz) matrix script
+  - Josh move Mark's memo into the wiki
+  - The spider maps are super cool! 
+
 ## 09/04/20
   - Model up and running at WFRC and produces reasonable results
   - University trips and recreation long trips need work
