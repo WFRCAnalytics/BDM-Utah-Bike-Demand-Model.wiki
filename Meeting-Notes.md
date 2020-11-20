@@ -10,7 +10,7 @@
     - Bert/Josh to prepare some analysis for next call for discussion
   - Additional bike trip generation terms
     - WFRC to attribute zones with bike lanes/path miles
-    - Then either they buffer (and count) or we do in the tool
+    - Then either they buffer before input or we do in the tool
     - There's other potential variables as well
     - Bert/Josh to propose additional zone measures and Mark review
   - Performance
