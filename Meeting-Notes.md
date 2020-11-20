@@ -1,3 +1,28 @@
+## 11/20/20
+  - Starting project back up again
+  - What's important to get done
+    - long distance rec model
+    - additional bike trip generation terms
+    - performance / memory usages improvements
+  - We'll implement a separate cost function for long distance rec
+    - Mark spec'd it out and Blake will implement
+    - Doesn't penalize slope
+    - Bert/Josh to prepare some analysis for next call for discussion
+  - Additional bike trip generation terms
+    - WFRC to attribute zones with bike lanes/path miles
+    - Then either they buffer (and count) or we do in the tool
+    - There's other potential variables as well
+    - Bert/Josh to propose additional zone measures and Mark review
+  - Performance
+    - Model takes 48gb RAM, which is a lot
+    - Would like it to run on "regular" computers for planners
+    - Everything stored in RAM to run faster
+    - Maybe we should switch to [igraph](https://igraph.org/python)?  More feature rich, fast, does one-to-many path building
+    - Uses C/C++ under the hood and has an active user community
+    - Let's look into storing numpy arrays as float4 instead of float8 or object or even scaled ints (*100)
+    - Blake to profile, investigate level-of-effort for nmupy data changes and a migration to igraph
+    - We could also re-use paths from skimming for assignment (rather than redo, which would save time)
+
 ## 09/18/20
   - Model results are looking good, thanks Josh for the analysis
   - This is our last call and we'll bill out for this phase
