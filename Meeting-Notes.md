@@ -11,16 +11,15 @@
   - Additional bike trip generation terms
     - WFRC to attribute zones with bike lanes/path miles
     - Then either they buffer before input or we do in the tool
-    - There's other potential variables as well
     - Bert/Josh to propose additional zone measures and Mark review
   - Performance
     - Model takes 48gb RAM, which is a lot
-    - Would like it to run on "regular" computers for planners
+    - Would like it to run on regular computers for planners
     - Everything stored in RAM to run faster
     - Maybe we should switch to [igraph](https://igraph.org/python)?  More feature rich, fast, does one-to-many path building
     - Uses C/C++ under the hood and has an active user community
-    - Let's look into storing numpy arrays as float4 instead of float8 or object or even scaled ints (*100)
-    - Blake to profile, investigate level-of-effort for nmupy data changes and a migration to igraph
+    - Let's look into storing numpy arrays as float4 instead of float8 or object or even scaled ints (*100) like DaySim
+    - Blake to profile, investigate level-of-effort for numpy data changes and a migration to igraph
     - We could also re-use paths from skimming for assignment (rather than redo, which would save time)
 
 ## 09/18/20
