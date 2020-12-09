@@ -13,7 +13,7 @@
     - Will use half the budget so its a big spend
     - pandanas is not well maintained and is a memory hog
     - We'll keep I/O formats the same so there is no change for the user
-    - We'll monitor our spend carefully so @Blake to provide update after 16 hours of work
+    - We agreed to do but we'll monitor our spend carefully so @Blake to provide update after 16 hours of work
   - Additional zone measures
     - Josh shared the new measures - bklane_len, bkpath_len, industrial, and bike_share
     - @Josh document and share for @Mark to review
