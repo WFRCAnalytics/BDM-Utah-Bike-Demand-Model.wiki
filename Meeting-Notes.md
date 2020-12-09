@@ -1,3 +1,24 @@
+## 12/04/20
+  - Runtimes
+    - Ran profiler and numpy calculations are not the big hit; the network stuff is
+    - Lots of info held in memory, nothing is released as we go; we accumulate everything
+    - There's a tradeoff between using less memory and being as fast as possible
+    - How can we get the required RAM from 48 GB to 16GB?
+    - Can we step through steps, load everything, close down, free up all memory, and then go to the next step?
+    - Basically, batch, loop through procedures and be mindful of memory usage without too much performance hit?
+  - Migrate to igraph
+    - Would help with memory needs and runtimes + maintenance
+    - Will likely take about two weeks, 80 hours
+    - It is well maintained, powerful, fast, and does one-to-many routing, which is what we need
+    - Will use half the budget so its a big spend
+    - pandanas is not well maintained and is a memory hog
+    - We'll keep I/O formats the same so there is no change for the user
+    - We'll monitor our spend carefully so @Blake to provide update after 16 hours of work
+  - Additional zone measures
+    - Josh shared the new measures - bklane_len, bkpath_len, industrial, and bike_share
+    - @Josh document and share for @Mark to review
+    - What about trailheads for mountain biking?  The team is still discussing what to do...maybe a separate trip purpose?
+
 ## 11/20/20
   - Starting project back up again
   - What's important to get done
