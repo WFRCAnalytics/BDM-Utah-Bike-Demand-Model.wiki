@@ -3,7 +3,7 @@
     - 94% of the current runtime is spent calculating shortest paths (in pure Python) so igraph in C should be much faster
     - Have network loaded and running with just link weights in igraph
     - Working in a Jupyter notebook, will commit to a new branch for team to see by next Wednesday
-    - Then Blake will move on to exploding nodes to add turn costs as well
+    - Then Blake will move on to exploding nodes to add turn costs
     - 70,000 links and 108,656 nodes
     - 12 turns per 4 leg so would add many links
     - Only need to do for nodes > 2 legs
