@@ -1,3 +1,21 @@
+## 12/18/20
+  - Path builder
+    - 94% of the current runtime is spent calculating shortest paths (in pure Python) so igraph in C should be much faster
+    - Have network loaded and running with just link weights in igraph
+    - Working in a Jupyter notebook, will commit to a new branch for team to see by next Wednesday
+    - Then Blake will move on to exploding nodes to add turn costs as well
+    - 70,000 links and 108,656 nodes
+    - 12 turns per 4 leg so would add many links
+    - Only need to do for nodes > 2 legs
+    - Blake to summarize nodes by num legs after call
+    - We're using igraph for some very large networks - the state of Washington OSM network - and it works fine
+    - Could possibly revise approach a bit if needed; let's try to replicate existing results so we can confirm correctness and then possibly revise after
+    - igraph has a saves path option
+    - Make sure to maintain existing link ids and node ids
+  - Admin
+    - Next meeting moved to 1/8
+    - Mark still to work on his todos
+
 ## 12/04/20
   - Runtimes
     - Ran profiler and numpy calculations are not the big hit; the network stuff is
