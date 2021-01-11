@@ -4,8 +4,7 @@
     - Doesn't include turn costs currently
     - 15 minutes to build in-memory graph
     - Runs in 3 hrs on server
-    - Saves paths and quickly reloads for assignment
-    - So don't re-run like previously
+    - Saves paths and quickly reloads for assignment so don't re-run like previously
     - Node explosion for turns now under development
     - Will add about 250,000 links
     - Will add a node explosion T/F filter attribute
