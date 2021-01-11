@@ -1,3 +1,26 @@
+## 01/08/21
+  - Path builder
+    - igraph version of WFRC bike model running on laptop and server
+    - Doesn't include turn costs currently
+    - 15 minutes to build in-memory graph
+    - Runs in 3 hrs on server
+    - Saves paths and quickly reloads for assignment
+    - So don't re-run like previously
+    - Node explosion for turns now under development
+    - Will add about 250,000 links
+    - Will add a node explosion T/F filter attribute
+    - 3+ legs for now and Blake will update input data for testing
+    - WFRC will update in the data eventually, and maybe include only signalized
+    - Make sure bike pathway connectors are excluded as well
+    - Take 20 minutes to get the shortest paths and then a couple hours to get the actual paths
+    - We're likely looking at around 120 hours to stand up the new version
+    - Blake continue on and send update next week
+  - Additional segmentation
+    - Mark shared the updated approach to segmentation
+    - Segments are commute, non-commute, rec-long, mt bike (to trailheads)
+    - Discussed a number of improvements that Mark will include in the updated memo next week
+    - We plan to test these once the igraph version is stood up
+
 ## 12/18/20
   - Path builder
     - 94% of the current runtime is spent calculating shortest paths (in pure Python) so igraph in C should be much faster
