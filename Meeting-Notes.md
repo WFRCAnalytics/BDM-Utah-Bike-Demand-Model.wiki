@@ -1,3 +1,28 @@
+## 01/29/21
+  - Path builder
+    - Both https://github.com/RSGInc/micromobility_toolset/tree/igraph and https://github.com/WFRCAnalytics/utah_bike_demand_model/tree/igraph updated
+    - All model variable costs (bike lane/blvd coefficients, slope, etc) restored
+    - Implemented node-explosion
+    - The node-explosion + turn cost algorithm adds about five minutes to the graph generation step, and approximately doubles the graph’s size, but doesn't added to the path-finding runtime
+    - Works on Blake's laptop with 32gb but runs out of memory for Josh's 48gb Windows machine
+    - Generate demand step takes 80 minutes now and it was 7 hours before
+    - Josh to try a few things:
+      - Try 7.5 mi max distance instead of 10
+      - Try restart with the assign demand flag argument so there's nothing extra in memory
+      - Try increasing Windows swap file size - https://superuser.com/questions/793304/how-to-increase-swap-memory-in-windows
+      - Maybe try Python 3.9 if nothing else works
+    - Blake to add progress logging to the assign demand step to aid Josh
+    - Overall we got about a 4x performance gain + a more extensible toolkit with the igraph update
+  - Additional market segments 
+    - We talked through Mark's updated memo
+    - Classification scheme could really be townie versus performance 
+    - We'll want to run the tool for 4 different configurations / segments
+    - Likely order to implement: split out commute / non-commute and run as separate configurations, then add mt bike, then rec long
+    - Bert/Josh to work on input data needs
+    - Blake/Mark to discuss implementation plan/hours estimate
+    - Then we'll reconvene to discuss next steps
+    - We have around $8k budget remaining 
+
 ## 01/08/21
   - Path builder
     - igraph version of WFRC bike model running on laptop and server
