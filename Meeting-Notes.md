@@ -1,3 +1,12 @@
+## 02/12/21
+  - Discussed performance issues
+  - for Josh on his windows machine, model runs in 21 hours
+  - for Blake on his mac laptop, 5.5 hours
+  - Blake to run same setup on Windows server
+  - Performance difference could be conda igraph versus pip igraph install
+  - Blake/Josh to test conda install rather than pip
+  - Blake to confirm laptop runtimes and profile run to look for speed ups
+
 ## 01/29/21
   - Path builder
     - Both https://github.com/RSGInc/micromobility_toolset/tree/igraph and https://github.com/WFRCAnalytics/utah_bike_demand_model/tree/igraph updated
