@@ -4,7 +4,7 @@
   - for Blake on his mac laptop, 5.5 hours
   - for Blake on Windows, took 15 hours
   - path finding step is slow; other steps about equal
-  - performance difference could be conda igraph versus pip igraph install
+  - performance difference could be [conda igraph](https://anaconda.org/conda-forge/python-igraph) versus [pip igraph](https://pypi.org/project/python-igraph/) install
   - Blake/Josh to test conda install rather than pip
   - Blake to confirm laptop runtimes and profile run to look for speed ups
 
