@@ -1,3 +1,22 @@
+## 03/01/21
+  - Model running on Josh's 32 GB computer and takes 2.5 hours
+  - Josh to review outputs to make sure things look ok
+  - Blake to tidy up software deliverable 
+    - Update readme / docs in both repos
+    - Drop old AMBAG example
+    - Merge code to master (to "release")
+  - Josh to make all zone variables lower case
+  - What's next for the project?
+    - We only have a little bit of budget remaining
+    - We need to work on long distance rec market next
+    - Want to show something going on in the canyons to inspire the next phase of work
+    - What can we do with some limited additional funding?  
+  - Bert to look for additional funds
+  - RSG to spec software improvements for long distance rec according to Mark's design
+  - The non-commute and mt bike markets will come in a later phase, post July 1
+  - Calibration will come later
+  - Josh to clean-up and share some ArcGIS online maps too
+
 ## 02/12/21
   - Discussed performance issues
   - for Josh on his windows machine, model runs in 21 hours
