@@ -1,3 +1,14 @@
+## 03/12/21
+  - Blake tidied up code, example, and both repos
+  - @Josh to now test
+  - UDOT will be funding the project extension so add Stephanie to the calls
+  - @Blake check intrazonal trip counts since fixed bug in igraph version
+  - Overall results of the before and after igraph look very similar
+  - New config file will include the settings for all three markets - commute, non-commute, and long distance rec
+  - @Blake to finish non-commute and then start on LDR
+  - @Josh to get started on creating the LDR zone fields
+  - We'll get the existing design working and then work on possible improvements if resources allow
+
 ## 03/01/21
   - Model running on Josh's 32 GB computer and takes 2.5 hours
   - Josh to review outputs to make sure things look ok
