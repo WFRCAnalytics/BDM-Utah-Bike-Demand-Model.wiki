@@ -1,3 +1,17 @@
+## 04/02/21
+  - Blake added long distance rec, mt bike, and split out commute/non-commute path building
+  - All code in the repo for WFRC testing
+  - Josh ran successfully and now working on QA/QC
+  - Will produce maps of trip generation and path volumes for each trip purpose
+  - We'll add logging for the OD pairs and the number of trips that share a network loading node and therefore don't load on the network
+  - This will help us decide if this is a significant issue or not
+  - Could also add a minimum trip distance to help with the short trips issue
+  - Josh to experiment with [NUMEXPR_MAX_THREADS](https://numexpr.readthedocs.io/projects/NumExpr3/en/latest/user_guide.html) to maybe increase runtime
+  - WFRC will be updating the microzones in the future, including splitting better where land use is different
+  - Let's meet again in 2 weeks
+  - We have some budget remaining for fixes/QA/QC/support/etc
+  - Come July we'll have another phase of work to make improvements based on a few months of use
+
 ## 03/12/21
   - Blake tidied up code, example, and both repos
   - @Josh to now test
