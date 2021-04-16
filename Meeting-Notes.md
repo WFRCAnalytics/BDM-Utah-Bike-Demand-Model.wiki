@@ -1,3 +1,26 @@
+## 04/16/21
+  - Fixed two issues in the code - a buffering transposed issue and nhb being done twice
+  - Updated results - https://wfrc.maps.arcgis.com/apps/mapviewer/index.html?webmap=9ad60c148fdd4b2fa57706fbb7bdfaa1
+  - Results look much better, but still some work to do on calibration/validation
+  - Reviewed some issue spots/maps and many of the previous issues have been resolved
+  - Network needs some clean-up in some spots
+  - Potential software enhancements
+    - parallel path building
+    - multiple zone loading points
+    - stochastic path building 
+    - saving of paths
+  - Potential calibration/validation process
+    - Review each purpose on its own
+    - Identify 5 locations for each purpose to review
+    - Review trip generation results
+    - Review trip distribution results
+    - Review path results
+    - Sensitivity test each coefficient/variable in the mode - set to 0, cut in half, double, etc. - and review results
+  - Good to check trips per HH, person by purpose and bike miles traveled by purpose per HH, person
+    - Mark provide SACOG numbers and some ideas for calibration/validation exploration by WFRC
+  - WFRC to now do calibration/validation exploration
+  - We'll reconvene the project later this summer
+
 ## 04/02/21
   - Blake added long distance rec, mt bike, and split out commute/non-commute path building
   - All code in the repo for WFRC testing
