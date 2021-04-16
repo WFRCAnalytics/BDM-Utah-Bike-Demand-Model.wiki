@@ -10,7 +10,7 @@
     - stochastic path building 
     - saving of paths
   - Potential calibration/validation process
-    - Review each purpose on its own
+    - Run and review each purpose on its own
     - Identify 5 locations for each purpose to review
     - Review trip generation results
     - Review trip distribution results
